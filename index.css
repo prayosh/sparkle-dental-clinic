@@ -221,3 +221,9 @@ input:focus, select:focus, textarea:focus {
     box-shadow: 0 0 12px 4px rgba(13, 148, 136, 0.2);
   }
 }
+
+section#symptoms:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div#symptoms-button-group:nth-of-type(1) > button:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) {
+  background-color: #00924e;
+  border-style: solid;
+}
+

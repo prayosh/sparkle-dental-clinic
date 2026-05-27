@@ -402,6 +402,7 @@ function renderTriageChecker() {
         if (check) {
           check.innerHTML = '';
           check.classList.remove('bg-teal-600', 'border-teal-600');
+          check.classList.add('bg-white', 'border-gray-300');
         }
       });
       renderTriageChecker();
@@ -418,21 +419,27 @@ function setupTriageSystem() {
     btn.addEventListener('click', () => {
       const id = btn.getAttribute('data-symptom-id') || '';
       const check = btn.querySelector('.checkbox-indicator');
-      
-      if (activeSymptomsList.includes(id)) {
-        // Remove
-        activeSymptomsList = activeSymptomsList.filter(item => item !== id);
-        btn.classList.remove('border-teal-500', 'bg-teal-50/70');
-        if (check) {
-          check.innerHTML = '';
-          check.classList.remove('bg-teal-600', 'border-teal-600');
+      const alreadySelected = activeSymptomsList.includes(id);
+
+      // Deselect all symptoms first
+      activeSymptomsList = [];
+      symptomButtons.forEach(b => {
+        b.classList.remove('border-teal-500', 'bg-teal-50/70');
+        const c = b.querySelector('.checkbox-indicator');
+        if (c) {
+          c.innerHTML = '';
+          c.classList.remove('bg-teal-600', 'border-teal-600');
+          c.classList.add('bg-white', 'border-gray-300');
         }
-      } else {
-        // Add
-        activeSymptomsList.push(id);
+      });
+      
+      if (!alreadySelected) {
+        // Choose only the clicked symptom
+        activeSymptomsList = [id];
         btn.classList.add('border-teal-500', 'bg-teal-50/70');
         if (check) {
-          check.innerHTML = '<i data-lucide="check" class="w-3.5 h-3.5 text-white"></i>';
+          check.innerHTML = '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="width: 14px; height: 14px; display: block;"><path d="M4 12L9 17L20 6"></path></svg>';
+          check.classList.remove('bg-white', 'border-gray-300');
           check.classList.add('bg-teal-600', 'border-teal-600');
         }
       }

@@ -110,7 +110,7 @@
           <div class="flex items-center gap-4">
             <a href="tel:+911234567890" class="flex items-center gap-1 hover:text-teal-605 text-gray-700 font-bold hover:underline">
               <i data-lucide="phone-call" class="w-3.5 h-3.5 text-teal-650"></i>
-              📞 Emergency Support: +91 12345 67890
+               Emergency Support: +91 12345 67890
             </a>
           </div>
         </div>
@@ -171,7 +171,7 @@
           <div class="border-t border-gray-100 my-2 pt-3">
             <a href="tel:+911234567890" class="mobile-nav-target w-full justify-center px-5 py-3.5 bg-teal-600 hover:bg-teal-700 text-white font-medium text-sm rounded-xl flex items-center gap-2 shadow-md">
               <i data-lucide="phone-call" class="w-5 h-5 animate-bounce"></i>
-              📞 Call: +91 12345 67890
+               Call: +91 12345 67890
             </a>
           </div>
         </div>
@@ -201,7 +201,7 @@
                 <i data-lucide="star" class="w-3.5 h-3.5 fill-current text-amber-500/30 stroke-none"></i>
               </span>
               <span class="text-xs font-semibold font-mono tracking-wide">
-                ⭐⭐⭐⭐ 4.9/5 Rating on Google Business (Over 500+ Verified Patient Reviews)
+                 4.9/5 Rating on Google Business (Over 500+ Verified Patient Reviews)
               </span>
             </div>
 
@@ -249,9 +249,6 @@
               <a href="#estimator-booking-block" class="px-6 py-3.5 bg-gradient-to-r from-teal-650 to-emerald-600 bg-teal-600 hover:from-teal-750 text-white font-bold text-sm rounded-xl shadow-lg shadow-teal-100 flex items-center gap-2 transition-transform hover:-translate-y-0.5">
                 Book Online Appointment
                 <i data-lucide="calendar" class="w-4 h-4"></i>
-              </a>
-              <a href="#whitening-simulator-block" class="px-6 py-3.5 bg-white hover:bg-gray-50 border border-gray-250 text-gray-700 font-semibold text-sm rounded-xl shadow-sm transition-colors block">
-                View Real Patient Results
               </a>
             </div>
 
@@ -425,18 +422,16 @@
                 <!-- Output state containing dynamic cards -->
                 <div id="self-assessment-wrapper" class="flex flex-col justify-between h-full space-y-6">
                   
-                  {/* Empty state when zero chosen */}
                   <div id="self-assessment-empty" class="flex-1 flex flex-col items-center justify-center text-center py-8">
                     <div class="w-14 h-14 rounded-full bg-teal-100 text-teal-605 flex items-center justify-center mb-3 animate-bounce">
                       <i data-lucide="info" class="w-7 h-7"></i>
                     </div>
                     <h5 class="font-display font-semibold text-gray-800 text-sm">Select Your Symptoms</h5>
                     <p class="text-xs text-gray-500 mt-2 max-w-xs">
-                      Choose one or more symptoms on the left to unlock customized homecare guidance and clinical actions.
+                      Choose a symptom on the left to unlock customized homecare guidance and clinical actions.
                     </p>
                   </div>
 
-                  {/* Diagnostic details (hidden initially, toggled by JS) */}
                   <div id="self-assessment-results" class="hidden space-y-4">
                     <div class="flex items-center gap-2 mb-3" id="triage-status-badge">
                       <!-- Active Badge Injected -->
@@ -624,7 +619,7 @@
           </p>
         </div>
 
-        {/* Filter categories tabs */}
+        <!-- Filter categories tabs -->
         <div class="flex flex-wrap justify-center gap-1.5 bg-gray-200/50 py-1.5 px-2 rounded-2xl max-w-2xl mx-auto border border-gray-100">
           <button type="button" data-category="all" class="category-tab px-4 py-2 text-xs sm:text-sm font-semibold rounded-xl capitalize transition-all cursor-pointer bg-white text-teal-950 shadow-sm">
             All Treatments
@@ -640,7 +635,7 @@
           </button>
         </div>
 
-        {/* Main interactive segment */}
+        <!-- Main interactive segment -->
         <div id="dental-treatment-calculator" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           <!-- Treatment select list (7 cols) -->

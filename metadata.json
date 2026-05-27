@@ -1,6 +1,0 @@
-{
-  "name": "Sparkle Dental Clinic",
-  "description": "A modern, welcoming web experience for Sparkle Dental Clinic with custom service highlights, interactive booking forms, patient testimonials, and care guidelines.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
